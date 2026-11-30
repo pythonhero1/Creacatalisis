@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+export function getStaticPaths(){return [
+{params:{page:'shop'},props:{title:'Shop the collection',description:'Explore handmade jewelry from Catálisis.',body:'Discover the current collection on the official Catálisis website.',action:'Visit the official store'}},
+{params:{page:'about'},props:{title:'Our story',description:'Discover the inspiration behind Catálisis.',body:'Catálisis explores artistic expression through handmade jewelry, creativity and transformation.',action:'Explore the official website'}},
+{params:{page:'custom-jewelry'},props:{title:'Custom jewelry',description:'Explore personal jewelry enquiries.',body:'Visit the official Catálisis website to enquire about a custom piece.',action:'Enquire on the official website'}},
+{params:{page:'contact'},props:{title:'Get in touch',description:'Contact Catálisis through its official website.',body:'For questions about jewelry, orders or custom pieces, use the official business website.',action:'Visit the official website'}}
+]}
+const {title,description,body,action}=Astro.props;
+---
+<Base {title} {description}><section class="wrap section min-h-[55vh]"><h1 class="text-5xl md:text-6xl">{title}</h1><p class="max-w-xl my-8">{body}</p><a class="cta" href="https://www.creacatalisis.com/">{action}</a></section></Base>
