@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { email } from '../data/shop';
+---
+<Base title="Contact Catalina" description="Contact Catálisis about handmade jewelry, custom work or existing orders.">
+  <section class="wrap section editorial-grid" id="contact">
+    <div>
+      <p class="eyebrow">Get in touch</p><h1>Contact Catalina</h1>
+      <p class="lead">Have a question about a piece, an order, or an idea for custom jewelry? Send Catalina a note.</p>
+      <div class="actions"><a class="button" href={'mailto:' + email}>Email Catalina <span class="arrow" aria-hidden="true"></span></a><a class="text-link" href="https://www.creacatalisis.com/#contact">Use the official contact form <span class="arrow" aria-hidden="true"></span></a></div>
+      <div class="contact-details"><a class="text-link" href={'mailto:' + email}>{email}</a><a class="text-link" href="https://www.instagram.com/_catalisis">Instagram</a><a class="text-link" href="https://www.facebook.com/creacatalisis">Facebook</a></div>
+      <p>For delivery, returns, and jewelry care, see the <a class="text-link" href="/faq/">FAQ</a>.</p>
+    </div>
+    <img class="editorial-photo" src="/images/studio-detail.webp" alt="Pale stone with flowing bands" width="900" height="900" />
+  </section>
+</Base>

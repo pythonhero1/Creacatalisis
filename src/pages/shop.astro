@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductCard from '../components/ProductCard.astro';
+import { products } from '../data/shop';
+---
+<Base title="Shop handmade jewelry" description="Browse original Catálisis jewelry, including ocean-inspired designs and handmade pieces by Catalina Paz.">
+  <section class="page-title"><div class="wrap"><p class="eyebrow">The collection</p><h1>Shop jewelry</h1><p>Discover Catalina Paz’s handmade jewelry, from colorful beadwork to pearl and shell pieces.</p></div></section>
+  <section class="wrap section catalog-section" aria-label="Jewelry catalog">
+    <form id="catalog-controls" class="filters" hidden>
+      <label>Search jewelry<input type="search" name="search" placeholder="Search by name" /></label>
+      <label>Availability<select name="stock"><option value="">All pieces</option><option value="available">Available</option><option value="sold">Sold out</option></select></label>
+      <label>Sort by<select name="sort"><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="name">Name, A to Z</option></select></label>
+    </form>
+    <p id="catalog-count" role="status" class="catalog-count">{products.length} pieces</p>
+    <div id="catalog-grid" class="catalog-grid">{products.map(product => <ProductCard {product} />)}</div>
+  </section>
+</Base>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#catalog-controls')!;
+  const grid = document.querySelector<HTMLElement>('#catalog-grid')!;
+  const count = document.querySelector<HTMLElement>('#catalog-count')!;
+  const cards = Array.from(grid.querySelectorAll<HTMLElement>('[data-product]'));
+  function update() {
+    const fields = new FormData(form);
+    const query = String(fields.get('search')).trim().toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+    const stock = fields.get('stock');
+    const sort = fields.get('sort');
+    const ordered = [...cards];
+    if (sort === 'name') ordered.sort((a,b) => a.dataset.name!.localeCompare(b.dataset.name!));
+    if (sort === 'low' || sort === 'high') ordered.sort((a,b) => {
+      if (!a.dataset.price || !b.dataset.price) return Number(Boolean(b.dataset.price)) - Number(Boolean(a.dataset.price));
+      return (Number(a.dataset.price) - Number(b.dataset.price)) * (sort === 'low' ? 1 : -1);
+    });
+    let visible = 0;
+    for (const card of ordered) {
+      const name = card.dataset.name!.normalize('NFD').replace(/\p{M}/gu, '');
+      const available = Boolean(card.dataset.price);
+      card.hidden = !name.includes(query) || (stock === 'available' && !available) || (stock === 'sold' && available);
+      if (!card.hidden) visible++;
+    }
+    grid.append(...ordered);
+    count.textContent = visible === 0 ? 'No pieces match. Try a different name or availability.' : visible === 1 ? '1 piece' : visible + ' pieces';
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('submit', event => event.preventDefault());
+  form.hidden = false;
+</script>

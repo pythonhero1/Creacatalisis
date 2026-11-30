@@ -1,6 +1,50 @@
 ---
 import '../styles/global.css';
-const {title,description}=Astro.props;
-const links=[['Home','/'],['Shop','/shop/'],['Our story','/about/'],['Custom jewelry','/custom-jewelry/'],['Contact','/contact/']];
+const { title, description } = Astro.props;
+const links = [['Shop', '/shop/'], ['The Story', '/about-3/'], ['FAQ', '/faq/'], ['Contact', '/contact/']];
+const current = Astro.url.pathname.replace(/\/$/, '');
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>{title} | Catálisis</title><meta name="description" content={description}/><meta property="og:title" content={title}/><meta property="og:description" content={description}/></head><body><a class="sr-only focus:not-sr-only" href="#main">Skip to content</a><div class="bg-ocean text-white text-center text-xs px-4 py-2">Private redesign preview prepared for Catálisis. This is an independent design concept and not the current official website.</div><header class="border-b border-stone-300"><div class="wrap flex flex-wrap items-center justify-between gap-4 py-6"><a href="/" class="font-serif text-3xl tracking-widest">Catálisis</a><nav aria-label="Main navigation" class="hidden md:flex gap-6 text-sm">{links.map(([label,url])=><a href={url}>{label}</a>)}</nav><details class="md:hidden"><summary class="cursor-pointer">Menu</summary><nav aria-label="Mobile navigation" class="flex flex-col gap-3 py-4">{links.map(([label,url])=><a href={url}>{label}</a>)}</nav></details></div></header><main id="main"><slot/></main><footer class="bg-ocean text-white py-12"><div class="wrap flex flex-wrap justify-between gap-8"><div><p class="font-serif text-3xl">Catálisis</p><p class="mt-3">Handmade jewelry</p></div><nav aria-label="Footer navigation" class="flex flex-col gap-2">{links.map(([label,url])=><a href={url}>{label}</a>)}</nav><div><a href="https://www.creacatalisis.com/">Official website</a><p class="text-sm mt-3">Independent design concept</p></div></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="icon" href="/images/shell-mark.webp" type="image/webp" />
+    <title>{title} | Catálisis</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title + ' | Catálisis'} />
+    <meta property="og:description" content={description} />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="announcement">Free standard shipping in the U.S.</div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label="Catálisis home"><img src="/images/logo.webp" alt="" width="113" height="46" /></a>
+        <nav aria-label="Main navigation" class="desktop-nav">
+          {links.map(([label, href]) => <a href={href} aria-current={current === href.slice(0,-1) ? 'page' : undefined}>{label}</a>)}
+        </nav>
+        <a class="header-cta" href="/custom-jewelry/">Custom jewelry <span class="arrow" aria-hidden="true"></span></a>
+        <details class="mobile-nav">
+          <summary>Menu</summary>
+          <nav aria-label="Mobile navigation">
+            {links.map(([label, href]) => <a href={href} aria-current={current === href.slice(0,-1) ? 'page' : undefined}>{label}</a>)}
+            <a href="/custom-jewelry/">Custom jewelry</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-grid grid gap-10 md:grid-cols-[1.6fr_1fr_1fr]">
+          <div><a href="/" class="footer-brand">catálisis.</a><p>Jewelry by Catalina Paz<br />Handmade in San Diego, California</p></div>
+          <nav aria-label="Footer navigation"><p class="eyebrow">Explore</p>{links.map(([label, href]) => <a href={href}>{label}</a>)}<a href="/custom-jewelry/">Custom jewelry</a></nav>
+          <nav aria-label="Social and contact links"><p class="eyebrow">Connect</p><a href="mailto:info@creacatalisis.com">Email Catálisis</a><a href="https://www.instagram.com/_catalisis">Instagram</a><a href="https://www.facebook.com/creacatalisis">Facebook</a></nav>
+        </div>
+        <div class="footer-note"><span>Independent redesign preview</span><a href="https://www.creacatalisis.com/">Visit the official site <span class="arrow" aria-hidden="true"></span></a></div>
+      </div>
+    </footer>
+  </body>
+</html>

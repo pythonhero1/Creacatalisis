@@ -1,0 +1,921 @@
+[
+  {
+    "slug": "serpiente",
+    "name": "Serpiente",
+    "price": 52.0,
+    "url": "https://www.creacatalisis.com/product-page/serpiente",
+    "photos": [
+      "/images/serpiente.webp",
+      "/images/serpiente-2.webp",
+      "/images/serpiente-3.webp",
+      "/images/serpiente-4.webp",
+      "/images/serpiente-5.webp",
+      "/images/serpiente-6.webp",
+      "/images/serpiente-7.webp"
+    ],
+    "details": [
+      "Quartz + Rainbow Hematite",
+      "14K gold plated",
+      "2in long, light weight",
+      "handmade with patience"
+    ]
+  },
+  {
+    "slug": "fish-in-the-river",
+    "name": "Fish in the River",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/fish-in-the-river",
+    "photos": [
+      "/images/fish-in-the-river.webp",
+      "/images/fish-in-the-river-2.webp",
+      "/images/fish-in-the-river-3.webp",
+      "/images/fish-in-the-river-4.webp",
+      "/images/fish-in-the-river-5.webp"
+    ],
+    "details": [
+      "Amazonite + Pearls",
+      "14K gold plated",
+      "3in long, light weight",
+      "one of a kind",
+      "handmade with ebb & flow"
+    ]
+  },
+  {
+    "slug": "flores",
+    "name": "Flores",
+    "price": 46.0,
+    "url": "https://www.creacatalisis.com/product-page/flores",
+    "photos": [
+      "/images/flores.webp",
+      "/images/flores-2.webp",
+      "/images/flores-3.webp",
+      "/images/flores-4.webp",
+      "/images/flores-5.webp"
+    ],
+    "details": [
+      "Handmade beauties perfect for any occasion! Light and playful.  35x34mm brass flowers with colorful beads.",
+      "14K gold plated leverbacks and wire."
+    ]
+  },
+  {
+    "slug": "pearl-necklace",
+    "name": "Pearl Necklace",
+    "price": 33.0,
+    "url": "https://www.creacatalisis.com/product-page/pearl-necklace",
+    "photos": [
+      "/images/pearl-necklace.webp",
+      "/images/pearl-necklace-2.webp",
+      "/images/pearl-necklace-3.webp",
+      "/images/pearl-necklace-4.webp",
+      "/images/pearl-necklace-5.webp"
+    ],
+    "details": [
+      "18k gold plated chain + pearlchain size: 18 in",
+      "* each pearl is unique. shape and size may vary."
+    ]
+  },
+  {
+    "slug": "daisies",
+    "name": "Daisies",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/daisies",
+    "photos": [
+      "/images/daisies.webp",
+      "/images/daisies-2.webp",
+      "/images/daisies-3.webp",
+      "/images/daisies-4.webp",
+      "/images/daisies-5.webp",
+      "/images/daisies-6.webp",
+      "/images/daisies-7.webp",
+      "/images/daisies-8.webp"
+    ],
+    "details": [
+      "16mm 18k gold plated hoop earrings + daisy enamel + pearls"
+    ]
+  },
+  {
+    "slug": "tuttifrutti",
+    "name": "TuttiFrutti",
+    "price": 44.0,
+    "url": "https://www.creacatalisis.com/product-page/tuttifrutti",
+    "photos": [
+      "/images/tuttifrutti.webp",
+      "/images/tuttifrutti-2.webp",
+      "/images/tuttifrutti-3.webp",
+      "/images/tuttifrutti-4.webp",
+      "/images/tuttifrutti-5.webp",
+      "/images/tuttifrutti-6.webp",
+      "/images/tuttifrutti-7.webp",
+      "/images/tuttifrutti-8.webp"
+    ],
+    "details": [
+      "14k gold plated earrings + glass beads"
+    ]
+  },
+  {
+    "slug": "ajíes",
+    "name": "Ajíes",
+    "price": 55.0,
+    "url": "https://www.creacatalisis.com/product-page/ajíes",
+    "photos": [
+      "/images/ajíes.webp",
+      "/images/ajíes-2.webp",
+      "/images/ajíes-3.webp",
+      "/images/ajíes-4.webp",
+      "/images/ajíes-5.webp",
+      "/images/ajíes-6.webp",
+      "/images/ajíes-7.webp",
+      "/images/ajíes-8.webp",
+      "/images/ajíes-9.webp"
+    ],
+    "details": [
+      "14k gold plated earrings + glass chilies"
+    ]
+  },
+  {
+    "slug": "ladybug",
+    "name": "Ladybugs",
+    "price": 38.0,
+    "url": "https://www.creacatalisis.com/product-page/ladybug",
+    "photos": [
+      "/images/ladybug.webp",
+      "/images/ladybug-2.webp",
+      "/images/ladybug-3.webp",
+      "/images/ladybug-4.webp",
+      "/images/ladybug-5.webp",
+      "/images/ladybug-6.webp",
+      "/images/ladybug-7.webp"
+    ],
+    "details": [
+      "14k gold plated ladybugs and leverbacks + copper wire + glass beads"
+    ]
+  },
+  {
+    "slug": "arcoiris",
+    "name": "Arcoiris",
+    "price": 48.0,
+    "url": "https://www.creacatalisis.com/product-page/arcoiris",
+    "photos": [
+      "/images/arcoiris.webp",
+      "/images/arcoiris-2.webp",
+      "/images/arcoiris-3.webp",
+      "/images/arcoiris-4.webp",
+      "/images/arcoiris-5.webp",
+      "/images/arcoiris-6.webp"
+    ],
+    "details": [
+      "14k gold plated earrings + glass beads"
+    ]
+  },
+  {
+    "slug": "coins",
+    "name": "Coins",
+    "price": 55.0,
+    "url": "https://www.creacatalisis.com/product-page/coins",
+    "photos": [
+      "/images/coins.webp",
+      "/images/coins-2.webp",
+      "/images/coins-3.webp",
+      "/images/coins-4.webp",
+      "/images/coins-5.webp",
+      "/images/coins-6.webp",
+      "/images/coins-7.webp"
+    ],
+    "details": [
+      "16MM 18k gold plated hoop + coin pearl"
+    ]
+  },
+  {
+    "slug": "ají",
+    "name": "Ají",
+    "price": 33.0,
+    "url": "https://www.creacatalisis.com/product-page/ají",
+    "photos": [
+      "/images/ají.webp",
+      "/images/ají-2.webp",
+      "/images/ají-3.webp",
+      "/images/ají-4.webp",
+      "/images/ají-5.webp",
+      "/images/ají-6.webp"
+    ],
+    "details": [
+      "16mm 18K gold plated hoop +  glass chili"
+    ]
+  },
+  {
+    "slug": "empress",
+    "name": "Empress",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/empress",
+    "photos": [
+      "/images/empress.webp",
+      "/images/empress-2.webp",
+      "/images/empress-3.webp",
+      "/images/empress-4.webp",
+      "/images/empress-5.webp"
+    ],
+    "details": [
+      "One of a kind, freshwater pearls with oval cz on top.",
+      "14K gold plated."
+    ]
+  },
+  {
+    "slug": "pearl-clusters",
+    "name": "Pearl Clusters",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/pearl-clusters",
+    "photos": [
+      "/images/pearl-clusters.webp",
+      "/images/pearl-clusters-2.webp",
+      "/images/pearl-clusters-3.webp",
+      "/images/pearl-clusters-4.webp",
+      "/images/pearl-clusters-5.webp",
+      "/images/pearl-clusters-6.webp",
+      "/images/pearl-clusters-7.webp",
+      "/images/pearl-clusters-8.webp"
+    ],
+    "details": [
+      "Beautiful, one of a kind, pearl clusters.Natural freshwater pearls.14K gold plated."
+    ]
+  },
+  {
+    "slug": "freshwater",
+    "name": "Freshwater",
+    "price": 28.0,
+    "url": "https://www.creacatalisis.com/product-page/freshwater",
+    "photos": [
+      "/images/freshwater.webp",
+      "/images/freshwater-2.webp",
+      "/images/freshwater-3.webp",
+      "/images/freshwater-4.webp",
+      "/images/freshwater-5.webp",
+      "/images/freshwater-6.webp",
+      "/images/freshwater-7.webp",
+      "/images/freshwater-8.webp",
+      "/images/freshwater-9.webp"
+    ],
+    "details": [
+      "Natural freshwater pearls on beautiful and comfortable square hoops.14K gold plated."
+    ]
+  },
+  {
+    "slug": "biwa-pearls",
+    "name": "Biwa Pearls",
+    "price": 44.0,
+    "url": "https://www.creacatalisis.com/product-page/biwa-pearls",
+    "photos": [
+      "/images/biwa-pearls.webp",
+      "/images/biwa-pearls-2.webp",
+      "/images/biwa-pearls-3.webp",
+      "/images/biwa-pearls-4.webp",
+      "/images/biwa-pearls-5.webp",
+      "/images/biwa-pearls-6.webp",
+      "/images/biwa-pearls-7.webp",
+      "/images/biwa-pearls-8.webp",
+      "/images/biwa-pearls-9.webp"
+    ],
+    "details": [
+      "Natural freshwater biwa pearls. I made a couple, they are all unique in shape but relatively similar, carefully selected and paired beautifully.14K gold plated."
+    ]
+  },
+  {
+    "slug": "clusters",
+    "name": "Clusters",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/clusters",
+    "photos": [
+      "/images/clusters.webp",
+      "/images/clusters-2.webp",
+      "/images/clusters-3.webp",
+      "/images/clusters-4.webp",
+      "/images/clusters-5.webp",
+      "/images/clusters-6.webp"
+    ],
+    "details": [
+      "Labradorite chip clusters earrings.14K Gold plated."
+    ]
+  },
+  {
+    "slug": "pearl-earrings",
+    "name": "Pearl Earrings",
+    "price": 18.0,
+    "url": "https://www.creacatalisis.com/product-page/pearl-earrings",
+    "photos": [
+      "/images/pearl-earrings.webp",
+      "/images/pearl-earrings-2.webp",
+      "/images/pearl-earrings-3.webp"
+    ],
+    "details": [
+      "Natural freshwater pearl. .925 sterling silver plated."
+    ]
+  },
+  {
+    "slug": "turquoise-1",
+    "name": "Turquoise",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/turquoise-1",
+    "photos": [
+      "/images/turquoise-1.webp",
+      "/images/turquoise-1-2.webp",
+      "/images/turquoise-1-3.webp",
+      "/images/turquoise-1-4.webp"
+    ],
+    "details": [
+      "Handmade Turquoise Ring.925 Sterling SilverSize: 9"
+    ]
+  },
+  {
+    "slug": "pearl-coin",
+    "name": "Mother Pearl",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/pearl-coin",
+    "photos": [
+      "/images/pearl-coin.webp",
+      "/images/pearl-coin-2.webp",
+      "/images/pearl-coin-3.webp",
+      "/images/pearl-coin-4.webp",
+      "/images/pearl-coin-5.webp",
+      "/images/pearl-coin-6.webp"
+    ],
+    "details": [
+      "Sterling Silver Pearl RingSize: 8"
+    ]
+  },
+  {
+    "slug": "río",
+    "name": "Río",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/río",
+    "photos": [
+      "/images/río.webp",
+      "/images/río-2.webp",
+      "/images/río-3.webp",
+      "/images/río-4.webp",
+      "/images/río-5.webp",
+      "/images/río-6.webp",
+      "/images/río-7.webp"
+    ],
+    "details": [
+      ".925 Sterling Silver + TurquoiseSize: 9"
+    ]
+  },
+  {
+    "slug": "amanita-muscaria",
+    "name": "Amanita Muscaria",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/amanita-muscaria",
+    "photos": [
+      "/images/amanita-muscaria.webp",
+      "/images/amanita-muscaria-2.webp",
+      "/images/amanita-muscaria-3.webp",
+      "/images/amanita-muscaria-4.webp",
+      "/images/amanita-muscaria-5.webp",
+      "/images/amanita-muscaria-6.webp",
+      "/images/amanita-muscaria-7.webp",
+      "/images/amanita-muscaria-8.webp",
+      "/images/amanita-muscaria-9.webp",
+      "/images/amanita-muscaria-10.webp",
+      "/images/amanita-muscaria-11.webp",
+      "/images/amanita-muscaria-12.webp",
+      "/images/amanita-muscaria-13.webp",
+      "/images/amanita-muscaria-14.webp",
+      "/images/amanita-muscaria-15.webp"
+    ],
+    "details": [
+      "Adorable gold plated earrings. I've come up with three sizes, but each mushroom is different, as they grow in nature. It's that time of the year. Glass beads and natural freshwater pearls. Copper wire. Sold in pairs."
+    ]
+  },
+  {
+    "slug": "lapis",
+    "name": "Lapis",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/lapis",
+    "photos": [
+      "/images/lapis.webp",
+      "/images/lapis-2.webp",
+      "/images/lapis-3.webp"
+    ],
+    "details": [
+      ".925 Sterling silver ring with beautiful lapis lazuli. Size: 10"
+    ]
+  },
+  {
+    "slug": "shark",
+    "name": "Shark",
+    "price": 44.0,
+    "url": "https://www.creacatalisis.com/product-page/shark",
+    "photos": [
+      "/images/shark.webp",
+      "/images/shark-2.webp",
+      "/images/shark-3.webp",
+      "/images/shark-4.webp",
+      "/images/shark-5.webp"
+    ],
+    "details": [
+      "Sometimes you just gotta be a shark..925 Sterling silver"
+    ]
+  },
+  {
+    "slug": "oshun",
+    "name": "Oshun",
+    "price": 85.0,
+    "url": "https://www.creacatalisis.com/product-page/oshun",
+    "photos": [
+      "/images/oshun.webp",
+      "/images/oshun-2.webp",
+      "/images/oshun-3.webp",
+      "/images/oshun-4.webp",
+      "/images/oshun-5.webp",
+      "/images/oshun-6.webp"
+    ],
+    "details": [
+      "Natural pearl with garnet and citrine..925 Sterling silver.Size: 8"
+    ]
+  },
+  {
+    "slug": "coin-pearl",
+    "name": "Coin Pearl",
+    "price": 77.0,
+    "url": "https://www.creacatalisis.com/product-page/coin-pearl",
+    "photos": [
+      "/images/coin-pearl.webp",
+      "/images/coin-pearl-2.webp",
+      "/images/coin-pearl-3.webp",
+      "/images/coin-pearl-4.webp",
+      "/images/coin-pearl-5.webp",
+      "/images/coin-pearl-6.webp"
+    ],
+    "details": [
+      "Unique pearl ring..925 Sterling silver.Size: 8 1/2"
+    ]
+  },
+  {
+    "slug": "amethyst-1",
+    "name": "Amethyst",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/amethyst-1",
+    "photos": [
+      "/images/amethyst-1.webp",
+      "/images/amethyst-1-2.webp",
+      "/images/amethyst-1-3.webp",
+      "/images/amethyst-1-4.webp",
+      "/images/amethyst-1-5.webp",
+      "/images/amethyst-1-6.webp"
+    ],
+    "details": [
+      ".925 Sterling silver amethyst ring. Size: 10"
+    ]
+  },
+  {
+    "slug": "cowrie-ring",
+    "name": "Cowrie Ring",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/cowrie-ring",
+    "photos": [
+      "/images/cowrie-ring.webp",
+      "/images/cowrie-ring-2.webp",
+      "/images/cowrie-ring-3.webp",
+      "/images/cowrie-ring-4.webp",
+      "/images/cowrie-ring-5.webp",
+      "/images/cowrie-ring-6.webp",
+      "/images/cowrie-ring-7.webp",
+      "/images/cowrie-ring-8.webp",
+      "/images/cowrie-ring-9.webp",
+      "/images/cowrie-ring-10.webp"
+    ],
+    "details": [
+      "Cowrie shell with glass beads in a resin bath. Surgical steel. These rings are made to be in safe contact water. Size: 8 (adjustable)"
+    ]
+  },
+  {
+    "slug": "madre",
+    "name": "Madre",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/madre",
+    "photos": [
+      "/images/madre.webp",
+      "/images/madre-2.webp",
+      "/images/madre-3.webp",
+      "/images/madre-4.webp",
+      "/images/madre-5.webp",
+      "/images/madre-6.webp",
+      "/images/madre-7.webp"
+    ],
+    "details": [
+      "Gold plated oval earrings with imperial jasper and keishi pearls."
+    ]
+  },
+  {
+    "slug": "ondas-1",
+    "name": "Olas",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/ondas-1",
+    "photos": [
+      "/images/ondas-1.webp",
+      "/images/ondas-1-2.webp",
+      "/images/ondas-1-3.webp",
+      "/images/ondas-1-4.webp",
+      "/images/ondas-1-5.webp",
+      "/images/ondas-1-6.webp",
+      "/images/ondas-1-7.webp",
+      "/images/ondas-1-8.webp"
+    ],
+    "details": [
+      "Gold plated brass waves. there. simple."
+    ]
+  },
+  {
+    "slug": "confetti-moon",
+    "name": "Confetti Moon",
+    "price": 22.0,
+    "url": "https://www.creacatalisis.com/product-page/confetti-moon",
+    "photos": [
+      "/images/confetti-moon.webp",
+      "/images/confetti-moon-2.webp",
+      "/images/confetti-moon-3.webp",
+      "/images/confetti-moon-4.webp",
+      "/images/confetti-moon-5.webp",
+      "/images/confetti-moon-6.webp"
+    ],
+    "details": [
+      "Gold plated fun frosted crackled quartz surrounded by confetti. It's a celebration!"
+    ]
+  },
+  {
+    "slug": "shells",
+    "name": "Shells",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/shells",
+    "photos": [
+      "/images/shells.webp",
+      "/images/shells-2.webp",
+      "/images/shells-3.webp",
+      "/images/shells-4.webp",
+      "/images/shells-5.webp",
+      "/images/shells-6.webp",
+      "/images/shells-7.webp",
+      "/images/shells-8.webp",
+      "/images/shells-9.webp",
+      "/images/shells-10.webp",
+      "/images/shells-11.webp"
+    ],
+    "details": [
+      "One of the first designs. It's nice to come back.Blue and Ivory shell drop with natural freshwater pearls on gold plated wire and leverbacks. Water queen vibes."
+    ]
+  },
+  {
+    "slug": "eye-candy",
+    "name": "Eye Candy",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/eye-candy",
+    "photos": [
+      "/images/eye-candy.webp",
+      "/images/eye-candy-2.webp",
+      "/images/eye-candy-3.webp"
+    ],
+    "details": [
+      "Beautiful red and white glass and rose quartz beads.Fun, fun, fun!"
+    ]
+  },
+  {
+    "slug": "strawberries",
+    "name": "Strawberries",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/strawberries",
+    "photos": [
+      "/images/strawberries.webp",
+      "/images/strawberries-2.webp",
+      "/images/strawberries-3.webp",
+      "/images/strawberries-4.webp",
+      "/images/strawberries-5.webp",
+      "/images/strawberries-6.webp",
+      "/images/strawberries-7.webp"
+    ],
+    "details": [
+      "Gold plated handmade earrings with strawberry quartz."
+    ]
+  },
+  {
+    "slug": "eclipse-1",
+    "name": "Eclipse",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/eclipse-1",
+    "photos": [
+      "/images/eclipse-1.webp",
+      "/images/eclipse-1-2.webp",
+      "/images/eclipse-1-3.webp",
+      "/images/eclipse-1-4.webp",
+      "/images/eclipse-1-5.webp",
+      "/images/eclipse-1-6.webp"
+    ],
+    "details": [
+      "Gold plated handmade earrings with multicolor glass beads and snowflake obsidian in the center."
+    ]
+  },
+  {
+    "slug": "corazón",
+    "name": "Corazón",
+    "price": 28.0,
+    "url": "https://www.creacatalisis.com/product-page/corazón",
+    "photos": [
+      "/images/corazón.webp",
+      "/images/corazón-2.webp",
+      "/images/corazón-3.webp",
+      "/images/corazón-4.webp",
+      "/images/corazón-5.webp",
+      "/images/corazón-6.webp",
+      "/images/corazón-7.webp",
+      "/images/corazón-8.webp",
+      "/images/corazón-9.webp"
+    ],
+    "details": [
+      "Gold plated handmade earrings."
+    ]
+  },
+  {
+    "slug": "viva-la-vida",
+    "name": "Viva La Vida",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/viva-la-vida",
+    "photos": [
+      "/images/viva-la-vida.webp",
+      "/images/viva-la-vida-2.webp",
+      "/images/viva-la-vida-3.webp",
+      "/images/viva-la-vida-4.webp",
+      "/images/viva-la-vida-5.webp",
+      "/images/viva-la-vida-6.webp"
+    ],
+    "details": [
+      "Gold plated handmade earrings with natural wood and multicolor glass beads."
+    ]
+  },
+  {
+    "slug": "flow",
+    "name": "Flow",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/flow",
+    "photos": [
+      "/images/flow.webp",
+      "/images/flow-2.webp",
+      "/images/flow-3.webp",
+      "/images/flow-4.webp",
+      "/images/flow-5.webp",
+      "/images/flow-6.webp"
+    ],
+    "details": [
+      "Gold plated handmade earrings with natural arrow stones and coin pearl."
+    ]
+  },
+  {
+    "slug": "14k-opal-ring",
+    "name": "14K Opal Ring",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/14k-opal-ring",
+    "photos": [
+      "/images/14k-opal-ring.webp",
+      "/images/14k-opal-ring-2.webp",
+      "/images/14k-opal-ring-3.webp",
+      "/images/14k-opal-ring-4.webp",
+      "/images/14k-opal-ring-5.webp",
+      "/images/14k-opal-ring-6.webp",
+      "/images/14k-opal-ring-7.webp"
+    ],
+    "details": [
+      "Beautiful 14K gold ring with natural opals and diamond.Diamond: 0.05 CTOpals: 0.5 CTW SIZE: 5"
+    ]
+  },
+  {
+    "slug": "18k-pearl-flower-ring",
+    "name": "18K Pearl Flower Ring",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/18k-pearl-flower-ring",
+    "photos": [
+      "/images/18k-pearl-flower-ring.webp",
+      "/images/18k-pearl-flower-ring-2.webp",
+      "/images/18k-pearl-flower-ring-3.webp",
+      "/images/18k-pearl-flower-ring-4.webp",
+      "/images/18k-pearl-flower-ring-5.webp",
+      "/images/18k-pearl-flower-ring-6.webp"
+    ],
+    "details": [
+      "Gorgeous 18K gold ring with cultivated pearls. SIZE: 7 US"
+    ]
+  },
+  {
+    "slug": "mano-a-mano",
+    "name": "Mano-A-Mano",
+    "price": 44.0,
+    "url": "https://www.creacatalisis.com/product-page/mano-a-mano",
+    "photos": [
+      "/images/mano-a-mano.webp",
+      "/images/mano-a-mano-2.webp",
+      "/images/mano-a-mano-3.webp"
+    ],
+    "details": [
+      "14k gold plated earrings."
+    ]
+  },
+  {
+    "slug": "turquoise-and-pearls",
+    "name": "Turquoise and Pearls",
+    "price": 33.0,
+    "url": "https://www.creacatalisis.com/product-page/turquoise-and-pearls",
+    "photos": [
+      "/images/turquoise-and-pearls.webp",
+      "/images/turquoise-and-pearls-2.webp"
+    ],
+    "details": [
+      "Freshwater pearls + turquoise.14K Gold Plated."
+    ]
+  },
+  {
+    "slug": "african-turquoise-sun",
+    "name": "African Turquoise Sun",
+    "price": 44.0,
+    "url": "https://www.creacatalisis.com/product-page/african-turquoise-sun",
+    "photos": [
+      "/images/african-turquoise-sun.webp",
+      "/images/african-turquoise-sun-2.webp",
+      "/images/african-turquoise-sun-3.webp"
+    ],
+    "details": [
+      "Handcradted sun earrings.14K Gold Plated."
+    ]
+  },
+  {
+    "slug": "flor-1",
+    "name": "Flor",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/flor-1",
+    "photos": [
+      "/images/flor-1.webp",
+      "/images/flor-1-2.webp",
+      "/images/flor-1-3.webp"
+    ],
+    "details": [
+      "Sterling Silver + Turquoise Size: 9"
+    ]
+  },
+  {
+    "slug": "mother",
+    "name": "Mother",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/mother",
+    "photos": [
+      "/images/mother.webp",
+      "/images/mother-2.webp",
+      "/images/mother-3.webp",
+      "/images/mother-4.webp"
+    ],
+    "details": [
+      "Sterling Silver + Natural Baroque Pearl Size: 7"
+    ]
+  },
+  {
+    "slug": "tres",
+    "name": "Tres",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/tres",
+    "photos": [
+      "/images/tres.webp",
+      "/images/tres-2.webp",
+      "/images/tres-3.webp"
+    ],
+    "details": [
+      "Sterling Silver + Australian Opals Size: 9.5"
+    ]
+  },
+  {
+    "slug": "fuego",
+    "name": "Fuego",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/fuego",
+    "photos": [
+      "/images/fuego.webp",
+      "/images/fuego-2.webp",
+      "/images/fuego-3.webp",
+      "/images/fuego-4.webp"
+    ],
+    "details": [
+      "Sterling Silver + Mexican Fire Opal.  Hammered texture.  Size: 7 1/4"
+    ]
+  },
+  {
+    "slug": "turquesa",
+    "name": "Turquesa",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/turquesa",
+    "photos": [
+      "/images/turquesa.webp",
+      "/images/turquesa-2.webp",
+      "/images/turquesa-3.webp"
+    ],
+    "details": [
+      "Sterling Silver + Turquoise Size: 7"
+    ]
+  },
+  {
+    "slug": "meow",
+    "name": "Meow!",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/meow",
+    "photos": [
+      "/images/meow.webp",
+      "/images/meow-2.webp",
+      "/images/meow-3.webp"
+    ],
+    "details": [
+      "Sterling Silver + Onyx  Size: 5-9 (adjustable)"
+    ]
+  },
+  {
+    "slug": "lil-friend",
+    "name": "Lil'Friend",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/lil-friend",
+    "photos": [
+      "/images/lil-friend.webp",
+      "/images/lil-friend-2.webp",
+      "/images/lil-friend-3.webp"
+    ],
+    "details": [
+      "Sterling Silver + Green Turquoise Size: 2.5"
+    ]
+  },
+  {
+    "slug": "coral",
+    "name": "Coral",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/coral",
+    "photos": [
+      "/images/coral.webp",
+      "/images/coral-2.webp",
+      "/images/coral-3.webp"
+    ],
+    "details": [
+      "Sterling Silver + CoralSize: 2.5"
+    ]
+  },
+  {
+    "slug": "delfín",
+    "name": "Delfín",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/delfín",
+    "photos": [
+      "/images/delfín.webp",
+      "/images/delfín-2.webp",
+      "/images/delfín-3.webp",
+      "/images/delfín-4.webp"
+    ],
+    "details": [
+      "Sterling Silver + Onyx  Size: 2 1/4"
+    ]
+  },
+  {
+    "slug": "sterling-band",
+    "name": "Sterling Band",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/sterling-band",
+    "photos": [
+      "/images/sterling-band.webp",
+      "/images/sterling-band-2.webp"
+    ],
+    "details": [
+      "Sterling Silver Ring"
+    ]
+  },
+  {
+    "slug": "rombo",
+    "name": "Rombo",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/rombo",
+    "photos": [
+      "/images/rombo.webp",
+      "/images/rombo-2.webp",
+      "/images/rombo-3.webp",
+      "/images/rombo-4.webp",
+      "/images/rombo-5.webp",
+      "/images/rombo-6.webp",
+      "/images/rombo-7.webp"
+    ],
+    "details": [
+      "Sterling Silver Ring"
+    ]
+  },
+  {
+    "slug": "trenza",
+    "name": "Trenza",
+    "price": null,
+    "url": "https://www.creacatalisis.com/product-page/trenza",
+    "photos": [
+      "/images/trenza.webp",
+      "/images/trenza-2.webp",
+      "/images/trenza-3.webp",
+      "/images/trenza-4.webp",
+      "/images/trenza-5.webp"
+    ],
+    "details": [
+      "Sterling Silver Ring"
+    ]
+  }
+]

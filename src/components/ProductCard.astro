@@ -1,0 +1,14 @@
+---
+import { money, productPath, type Product } from '../data/shop';
+interface Props { product: Product }
+const {product} = Astro.props;
+---
+<article class="product-card" data-product data-name={product.name.toLowerCase()} data-price={product.price ?? ''}>
+  <a href={productPath(product)}>
+    <div class="product-image">
+      <img src={product.photos[0]} alt={product.name} width="600" height="720" loading="lazy" decoding="async" />
+      {product.price === null && <span class="stock-badge">Sold out</span>}
+    </div>
+    <div class="product-meta"><h3>{product.name}</h3><span>{product.price === null ? 'View piece' : money.format(product.price)}</span></div>
+  </a>
+</article>

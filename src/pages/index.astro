@@ -1,4 +1,37 @@
 ---
 import Base from '../layouts/Base.astro';
+import ProductCard from '../components/ProductCard.astro';
+import { products, productPath } from '../data/shop';
+const lead = products[0];
+const featured = products.filter(p => ['flores','pearl-necklace','tuttifrutti','coins'].includes(p.slug));
 ---
-<Base title="Jewelry as personal expression" description="Explore the Catálisis handmade jewelry design concept."><section class="wrap section flex flex-col md:flex-row items-center gap-12"><div class="flex-1"><p class="uppercase tracking-[.2em] text-sm text-ocean">Artisan jewelry</p><h1 class="text-5xl md:text-7xl mt-5">Jewelry as personal expression.</h1><p class="mt-6 max-w-md">Discover handmade pieces inspired by creativity, transformation and the ocean.</p><div class="flex flex-wrap gap-5 items-center mt-8"><a class="cta" href="/shop/">Shop the collection</a><a class="underline" href="/custom-jewelry/">Explore custom jewelry</a></div></div><div class="placeholder flex-1 w-full aspect-[4/5]" role="img" aria-label="Placeholder for original jewelry photography">Original jewelry photography pending</div></section><section class="bg-white section"><div class="wrap"><h2 class="text-4xl mb-8">Find a piece that speaks to you</h2><div class="flex flex-wrap gap-6">{['Necklaces','Earrings','Rings'].map(name=><article class="flex-1 basis-56"><div class="placeholder aspect-square">Product photography pending</div><h3 class="text-2xl mt-4">{name}</h3><a class="underline" href="/shop/">Explore the collection</a></article>)}</div></div></section><section class="wrap section"><p class="uppercase tracking-widest text-sm">The story</p><h2 class="text-4xl mt-4">Creativity in every piece</h2><p class="max-w-xl my-6">Discover the artistic approach behind Catálisis and the inspiration for its handmade jewelry.</p><a class="cta" href="/about/">Our story</a></section><section class="bg-[#e7ded0] section"><div class="wrap"><h2 class="text-4xl">Make it personal</h2><p class="my-5">Explore the possibility of a custom jewelry piece.</p><a class="cta" href="/custom-jewelry/">Custom jewelry enquiries</a></div></section></Base>
+<Base title="Jewelry that transforms" description="Ocean-inspired jewelry handmade by Catalina Paz in San Diego, California. Discover one-of-a-kind pieces and custom designs.">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Handmade in San Diego, California</p>
+        <h1>Jewelry that <em>transforms.</em></h1>
+        <p class="hero-intro">Ocean-inspired pieces made by Catalina Paz. Shaped by hand, guided by intuition, and made to carry a story of your own.</p>
+        <div class="actions"><a class="button" href="/shop/">Shop the collection <span class="arrow" aria-hidden="true"></span></a><a class="text-link" href="/about-3/">Meet Catalina</a></div>
+      </div>
+      <figure class="hero-figure">
+        <a href={productPath(lead)}><img src="/images/serpiente.webp" alt="Serpiente, handmade quartz and rainbow hematite earrings" width="1440" height="960" fetchpriority="high" /></a>
+        <figcaption><a href={productPath(lead)}>Serpiente <span class="arrow" aria-hidden="true"></span></a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section wrap" aria-labelledby="featured">
+    <div class="section-heading"><div><p class="eyebrow">From the shop</p><h2 id="featured">Pieces to make your own</h2></div><a class="text-link" href="/shop/">View all jewelry <span class="arrow" aria-hidden="true"></span></a></div>
+    <div class="catalog-grid featured-grid">{featured.map(product => <ProductCard {product} />)}</div>
+  </section>
+  <section id="about" class="story-strip">
+    <div class="wrap story-grid">
+      <img src="/images/studio.webp" alt="Ocean surf between coastal rocks" width="900" height="660" loading="lazy" />
+      <div><p class="eyebrow">The story</p><h2>From a quiet practice to a jewelry line</h2><p>Metalsmithing began as a meditative practice for Catalina Paz. Today she works with metal, stone, pearl, and shell to create pieces that carry a little of that process with them.</p><a class="text-link" href="/about-3/">Read Catalina’s story <span class="arrow" aria-hidden="true"></span></a></div>
+    </div>
+  </section>
+  <section id="contact" class="wrap section custom-strip">
+    <div><p class="eyebrow">Custom jewelry</p><h2>Have a piece in mind?</h2><p>Tell Catalina what you’d like to make. Allow two to three weeks for custom work.</p></div>
+    <a class="button" href="/custom-jewelry/">Explore custom jewelry <span class="arrow" aria-hidden="true"></span></a>
+  </section>
+</Base>

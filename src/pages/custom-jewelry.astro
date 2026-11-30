@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { customEmail } from '../data/shop';
+---
+<Base title="Custom jewelry" description="Talk with Catalina Paz about a custom handmade jewelry piece.">
+  <section class="wrap section editorial-grid">
+    <div>
+      <p class="eyebrow">Made for you</p><h1>Custom jewelry</h1>
+      <p class="lead">If you have a piece in mind, tell Catalina what you’re imagining.</p>
+      <p>Share the kind of jewelry you’d like, the materials or colors you’re drawn to, and any deadline you have. Reference photos can help you show Catalina what you have in mind.</p>
+      <p>Allow two to three weeks for custom work.</p>
+      <a class="button" href={customEmail}>Email your idea <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+    <img class="editorial-photo" src="/images/pearl-coin.webp" alt="Mother Pearl, a Catálisis jewelry design" width="900" height="900" />
+  </section>
+</Base>

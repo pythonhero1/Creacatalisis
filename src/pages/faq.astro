@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+const questions = [
+  { id: 'shipping', title: 'Shipping', body: 'Allow two to three days for order processing and two to five business days for standard USPS shipping. Standard shipping in the U.S. is free. International shipping can take two weeks or longer. Contact Catalina in advance if you need express delivery.' },
+  { id: 'care', title: 'Jewelry care', body: 'Remove your jewelry before showering or swimming, and keep it away from perfume and hair products. Skip cleaning solutions and gently wipe the piece with a polishing cloth.' },
+  { id: 'returns', title: 'Returns and damage', body: 'Mail unused pieces back in the original packaging within 30 days of the shipping date and provide a tracking number. Customers cover return postage. Catálisis issues a full refund when the item arrives. Report any damage from shipping as soon as the package arrives.' },
+  { id: 'custom', title: 'Custom orders', body: 'Catálisis welcomes custom jewelry inquiries. Allow two to three weeks for custom work.' },
+  { id: 'privacy', title: 'Store privacy', body: 'The official store uses Wix. Catálisis uses your name, mailing address, and email to process orders. It shares information with the carrier when needed to ship your order.' },
+];
+---
+<Base title="Frequently asked questions" description="Find Catálisis shipping, jewelry care, returns and custom order information.">
+  <section class="page-title"><div class="wrap"><h1>Frequently asked questions</h1><p>Shipping, returns, and caring for your Catálisis jewelry.</p></div></section>
+  <section class="wrap section faq-grid">
+    <div class="faq-list">{questions.map(({ id, title, body }) => <article {id}><h2>{title}</h2><p>{body}</p>{id === 'custom' && <a class="text-link" href="/custom-jewelry/">Ask about custom jewelry</a>}{id === 'privacy' && <a class="text-link" href="https://www.creacatalisis.com/faq">Read the official store policy</a>}</article>)}</div>
+    <aside class="faq-aside"><h2>Still have a question?</h2><p>Get in touch with Catalina about your piece or order.</p><a class="button" href="/contact/">Get in touch <span class="arrow" aria-hidden="true"></span></a></aside>
+  </section>
+</Base>
