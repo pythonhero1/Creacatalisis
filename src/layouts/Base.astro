@@ -10,7 +10,7 @@ const current = Astro.url.pathname.replace(/\/$/, '');
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="robots" content="noindex,nofollow" />
-    <link rel="icon" href="/images/shell-mark.webp" type="image/webp" />
+    <link rel="icon" href="/brand/catalisis.webp" type="image/webp" />
     <title>{title} | Catálisis</title>
     <meta name="description" content={description} />
     <meta property="og:title" content={title + ' | Catálisis'} />
@@ -21,18 +21,26 @@ const current = Astro.url.pathname.replace(/\/$/, '');
     <div class="announcement">Free standard shipping in the U.S.</div>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="/" aria-label="Catálisis home"><img src="/images/logo.webp" alt="" width="113" height="46" /></a>
+        <a class="brand" href="/" aria-label="Catálisis home"><img src="/brand/catalisis.webp" alt="" width="192" height="167" /><span aria-hidden="true">catálisis.</span></a>
         <nav aria-label="Main navigation" class="desktop-nav">
           {links.map(([label, href]) => <a href={href} aria-current={current === href.slice(0,-1) ? 'page' : undefined}>{label}</a>)}
         </nav>
-        <a class="header-cta" href="/custom-jewelry/">Custom jewelry <span class="arrow" aria-hidden="true"></span></a>
-        <details class="mobile-nav">
-          <summary>Menu</summary>
-          <nav aria-label="Mobile navigation">
-            {links.map(([label, href]) => <a href={href} aria-current={current === href.slice(0,-1) ? 'page' : undefined}>{label}</a>)}
-            <a href="/custom-jewelry/">Custom jewelry</a>
-          </nav>
-        </details>
+        <div class="header-actions">
+          <a class="header-cta" href="/custom-jewelry/">Custom jewelry <span class="arrow" aria-hidden="true"></span></a>
+          <a class="cart-link" href="https://www.creacatalisis.com/cart-page" aria-label="View shopping cart">
+            <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M2 3h2.5l2.3 11.5a1 1 0 0 0 1 .8h10a1 1 0 0 0 1-.8L21 7H5.4" />
+              <circle cx="9" cy="20" r="1.25" /><circle cx="17" cy="20" r="1.25" />
+            </svg>
+          </a>
+          <details class="mobile-nav">
+            <summary>Menu</summary>
+            <nav aria-label="Mobile navigation">
+              {links.map(([label, href]) => <a href={href} aria-current={current === href.slice(0,-1) ? 'page' : undefined}>{label}</a>)}
+              <a href="/custom-jewelry/">Custom jewelry</a>
+            </nav>
+          </details>
+        </div>
       </div>
     </header>
     <main id="main" tabindex="-1"><slot /></main>
